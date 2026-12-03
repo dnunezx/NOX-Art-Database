@@ -353,27 +353,27 @@
 | Need for Speed: Undercover | BLUS30248 | 153997 | exact | validated | approved | approved |
 | F.E.A.R. 2: Project Origin | BLUS30251 | 384755 | exact | validated | approved | approved |
 | Skate 2 | BLUS30253 | 616175 | exact | validated | approved | approved |
-| NPPL Championship Paintball 2009 | BLUS30254 | none | exact | missing_square | pending | unverified |
+| NPPL Championship Paintball 2009 | BLUS30254 | none | exact | missing | pending | unverified |
 | Bionic Commando | BLUS30255 | none | unknown | missing | pending | unverified |
 | 50 Cent: Blood on the Sand | BLUS30256 | 173166 | exact | validated | approved | approved |
-| Guitar Hero: Metallica | BLUS30257 | none | exact | missing_square | pending | unverified |
-| Red Faction: Guerrilla | BLUS30258 | none | exact | missing_square | pending | unverified |
+| Guitar Hero: Metallica | BLUS30257 | none | exact | missing | pending | unverified |
+| Red Faction: Guerrilla | BLUS30258 | none | exact | missing | pending | unverified |
 | Sonic's Ultimate Genesis Collection | BLUS30259 | 396640 | exact | validated | approved | approved |
 | The Godfather II | BLUS30261 | 480377 | exact | validated | approved | approved |
 | Wheelman | BLUS30262 | 347557 | exact | validated | approved | approved |
 | Afro Samurai | BLUS30264 | 340806 | exact | validated | approved | approved |
 | Street Fighter IV | BLUS30265 | 172260 | exact | validated | approved | approved |
-| MLB Front Office Manager | BLUS30266 | none | exact | missing_square | pending | unverified |
-| Eat Lead: The Return of Matt Hazard | BLUS30267 | none | exact | missing_square | pending | unverified |
+| MLB Front Office Manager | BLUS30266 | none | exact | missing | pending | unverified |
+| Eat Lead: The Return of Matt Hazard | BLUS30267 | none | exact | missing | pending | unverified |
 | X-Men Origins: Wolverine: Uncaged Edition | BLUS30268 | none | unknown | missing | pending | unverified |
 | WWE Legends of WrestleMania | BLUS30269 | 733809 | exact | validated | approved | approved |
 | Resident Evil 5 | BLUS30270 | 136314 | exact | validated | approved | approved |
-| Trivial Pursuit | BLUS30271 | none | exact | missing_square | pending | unverified |
-| Ski-Doo Snowmobile Challenge | BLUS30272 | none | exact | missing_square | pending | unverified |
+| Trivial Pursuit | BLUS30271 | none | exact | missing | pending | unverified |
+| Ski-Doo Snowmobile Challenge | BLUS30272 | none | exact | missing | pending | unverified |
 | DreamWorks Monsters vs. Aliens | BLUS30273 | none | unknown | missing | pending | unverified |
 | Disney Sing It: High School Musical 3: Senior Year | BLUS30274 | none | unknown | missing | pending | unverified |
 | Wanted: Weapons of Fate | BLUS30275 | 174422 | exact | validated | approved | approved |
-| Major League Baseball 2K9 | BLUS30276 | none | exact | missing_square | pending | unverified |
+| Major League Baseball 2K9 | BLUS30276 | none | exact | missing | pending | unverified |
 | Dead to Rights: Retribution | BLUS30278 | 775058 | exact | validated | approved | approved |
 | Batman: Arkham Asylum | BLUS30279 | 193703 | exact | validated | approved | approved |
 | The Bigs 2 | BLUS30280 | 757388 | exact | validated | approved | approved |
@@ -382,26 +382,26 @@
 | Command & Conquer: Red Alert 3: Ultimate Edition | BLUS30283 | none | unknown | missing | pending | unverified |
 | Mini Ninjas | BLUS30284 | 158571 | exact | validated | approved | approved |
 | Fight Night Round 4 | BLUS30285 | 340810 | exact | validated | approved | approved |
-| Tiger Woods PGA Tour 10 | BLUS30286 | none | exact | missing_square | pending | unverified |
+| Tiger Woods PGA Tour 10 | BLUS30286 | none | exact | missing | pending | unverified |
 | Dynasty Warriors: Gundam 2 | BLUS30288 | 807937 | exact | validated | approved | approved |
 | 007: Blood Stone | BLUS30289 | none | unknown | missing | pending | unverified |
-| Guitar Hero: Smash Hits | BLUS30290 | none | exact | missing_square | pending | unverified |
+| Guitar Hero: Smash Hits | BLUS30290 | none | exact | missing | pending | unverified |
 | Guitar Hero: Van Halen | BLUS30291 | 480494 | exact | validated | approved | approved |
 | Guitar Hero 5 | BLUS30292 | 378600 | exact | validated | approved | approved |
 | Ice Age: Dawn of the Dinosaurs | BLUS30293 | 257082 | exact | validated | approved | approved |
 | Marvel: Ultimate Alliance 2 | BLUS30294 | 139066 | exact | validated | approved | approved |
 | Blur | BLUS30295 | 567661 | exact | validated | approved | approved |
 | Singularity | BLUS30296 | none | unknown | missing | pending | unverified |
-| Transformers: Revenge of the Fallen | BLUS30297 | none | exact | missing_square | pending | unverified |
+| Transformers: Revenge of the Fallen | BLUS30297 | none | exact | missing | pending | unverified |
 | Wolfenstein | BLUS30298 | 146870 | exact | validated | approved | approved |
-| UFC 2009 Undisputed | BLUS30299 | none | exact | missing_square | pending | unverified |
+| UFC 2009 Undisputed | BLUS30299 | none | exact | missing | pending | unverified |
 | Split/Second | BLUS30300 | 540719 | exact | validated | approved | approved |
 | Shaun White Skateboarding | BLUS30303 | 592590 | exact | validated | approved | approved |
 | Damnation | BLUS30304 | none | unknown | missing | pending | unverified |
 | Disney/Pixar Up | BLUS30305 | 741166 | exact | validated | approved | approved |
-| Dynasty Warriors 6: Empires | BLUS30306 | none | exact | missing_square | pending | unverified |
+| Dynasty Warriors 6: Empires | BLUS30306 | none | exact | missing | pending | unverified |
 | Ghostbusters: The Video Game | BLUS30307 | 376027 | exact | validated | approved | approved |
-| Heroes over Europe | BLUS30308 | none | exact | missing_square | pending | unverified |
+| Heroes over Europe | BLUS30308 | none | exact | missing | pending | unverified |
 | Brink | BLUS30310 | 137095 | exact | validated | approved | approved |
 | Rogue Warrior | BLUS30311 | 455460 | exact | validated | approved | approved |
 | Sacred 2: Fallen Angel | BLUS30312 | 156438 | exact | validated | approved | approved |
@@ -409,21 +409,21 @@
 | Fuel | BLUS30314 | 844049 | exact | validated | approved | approved |
 | Operation Flashpoint: Dragon Rising | BLUS30316 | 140735 | exact | validated | approved | approved |
 | Overlord II | BLUS30317 | 430928 | exact | validated | approved | approved |
-| Terminator Salvation | BLUS30318 | none | exact | missing_square | pending | unverified |
+| Terminator Salvation | BLUS30318 | none | exact | missing | pending | unverified |
 | Disney/Pixar Cars: Race-O-Rama | BLUS30319 | none | unknown | missing | pending | unverified |
 | Darksiders | BLUS30320 | 679163 | exact | validated | approved | approved |
 | MX vs. ATV Reflex | BLUS30321 | 407591 | exact | validated | approved | approved |
 | Dark Void | BLUS30323 | 150092 | exact | validated | approved | approved |
 | Ride to Hell: Retribution | BLUS30324 | 210061 | exact | validated | approved | approved |
-| Tony Hawk: Ride | BLUS30325 | none | exact | missing_square | pending | unverified |
+| Tony Hawk: Ride | BLUS30325 | none | exact | missing | pending | unverified |
 | G.I. Joe: The Rise of Cobra | BLUS30326 | 356580 | exact | validated | approved | approved |
-| Rock Band Track Pack: Classic Rock | BLUS30327 | none | exact | missing_square | pending | unverified |
-| Stormrise | BLUS30328 | none | exact | missing_square | pending | unverified |
-| Quantum Theory | BLUS30329 | none | exact | missing_square | pending | unverified |
+| Rock Band Track Pack: Classic Rock | BLUS30327 | none | exact | missing | pending | unverified |
+| Stormrise | BLUS30328 | none | exact | missing | pending | unverified |
+| Quantum Theory | BLUS30329 | none | exact | missing | pending | unverified |
 | Brütal Legend | BLUS30330 | 818715 | exact | validated | approved | approved |
-| Leisure Suit Larry: Box Office Bust | BLUS30331 | none | exact | missing_square | pending | unverified |
-| JASF: Jane's Advanced Strike Fighters | BLUS30333 | none | unknown | missing_game | pending | unverified |
-| Backbreaker | BLUS30334 | none | exact | missing_square | pending | unverified |
+| Leisure Suit Larry: Box Office Bust | BLUS30331 | none | exact | missing | pending | unverified |
+| JASF: Jane's Advanced Strike Fighters | BLUS30333 | none | unknown | missing | pending | unverified |
+| Backbreaker | BLUS30334 | none | exact | missing | pending | unverified |
 | Splatterhouse | BLUS30335 | none | unknown | missing | pending | unverified |
 | Katamari Forever | BLUS30336 | 559134 | exact | validated | approved | approved |
 | Castlevania: Lords of Shadow | BLUS30339 | 193986 | exact | validated | approved | approved |
@@ -432,51 +432,51 @@
 | Sonic & Sega All-Stars Racing | BLUS30342 | 199613 | exact | validated | approved | approved |
 | Virtua Tennis 2009 | BLUS30343 | 733558 | exact | validated | approved | approved |
 | Vancouver 2010 | BLUS30344 | none | unknown | missing | pending | unverified |
-| NHL 10 | BLUS30345 | none | exact | missing_square | pending | unverified |
+| NHL 10 | BLUS30345 | none | exact | missing | pending | unverified |
 | Call of Juarez: Bound in Blood | BLUS30347 | 139882 | exact | validated | approved | approved |
-| Cross Edge | BLUS30348 | none | exact | missing_square | pending | unverified |
+| Cross Edge | BLUS30348 | none | exact | missing | pending | unverified |
 | Green Day: Rock Band | BLUS30350 | 774942 | exact | validated | approved | approved |
-| Rock Band: Country Track Pack | BLUS30351 | none | exact | missing_square | pending | unverified |
-| Rock Band: Metal Track Pack | BLUS30352 | none | exact | missing_square | pending | unverified |
+| Rock Band: Country Track Pack | BLUS30351 | none | exact | missing | pending | unverified |
+| Rock Band: Metal Track Pack | BLUS30352 | none | exact | missing | pending | unverified |
 | The King of Fighters XII | BLUS30353 | 137516 | exact | validated | approved | approved |
 | Disney G-Force | BLUS30354 | none | unknown | missing | pending | unverified |
-| NCAA Football 10 | BLUS30355 | none | exact | missing_square | pending | unverified |
+| NCAA Football 10 | BLUS30355 | none | exact | missing | pending | unverified |
 | Bakugan: Battle Brawlers | BLUS30356 | 705715 | exact | validated | approved | approved |
 | Transformers: War for Cybertron | BLUS30357 | 136647 | exact | validated | approved | approved |
 | Saw | BLUS30358 | none | unknown | missing | pending | unverified |
 | Tekken 6 | BLUS30359 | 255274 | exact | validated | approved | approved |
 | Inversion | BLUS30360 | none | unknown | missing | pending | unverified |
-| Cloudy with a Chance of Meatballs | BLUS30363 | none | exact | missing_square | pending | unverified |
+| Cloudy with a Chance of Meatballs | BLUS30363 | none | exact | missing | pending | unverified |
 | Assassin's Creed II | BLUS30364 | 193698 | exact | validated | approved | approved |
-| Hannah Montana: The Movie | BLUS30365 | none | exact | missing_square | pending | unverified |
-| Planet 51: The Game | BLUS30366 | none | exact | missing_square | pending | unverified |
+| Hannah Montana: The Movie | BLUS30365 | none | exact | missing | pending | unverified |
+| Planet 51: The Game | BLUS30366 | none | exact | missing | pending | unverified |
 | Bayonetta | BLUS30367 | 137556 | exact | validated | approved | approved |
 | DJ Hero | BLUS30368 | 224474 | exact | validated | approved | approved |
-| MotoGP 09/10 | BLUS30369 | none | exact | missing_square | pending | unverified |
-| Tornado Outbreak | BLUS30371 | none | exact | missing_square | pending | unverified |
+| MotoGP 09/10 | BLUS30369 | none | exact | missing | pending | unverified |
+| Tornado Outbreak | BLUS30371 | none | exact | missing | pending | unverified |
 | Band Hero | BLUS30372 | 207005 | exact | validated | approved | approved |
 | James Cameron's Avatar: The Game | BLUS30374 | 699487 | exact | validated | approved | approved |
 | Madden NFL 10 | BLUS30375 | 733660 | exact | validated | approved | approved |
 | Watchmen: The End Is Nigh: Parts 1 and 2 | BLUS30376 | none | unknown | missing | pending | unverified |
 | Call of Duty: Modern Warfare 2 | BLUS30377 | none | unknown | missing | pending | unverified |
-| Karaoke Revolution | BLUS30378 | none | exact | missing_square | pending | unverified |
-| F1 2010 | BLUS30379 | none | exact | missing_square | pending | unverified |
-| Ninja Gaiden Sigma 2 | BLUS30380 | none | exact | missing_square | pending | unverified |
+| Karaoke Revolution | BLUS30378 | none | exact | missing | pending | unverified |
+| F1 2010 | BLUS30379 | none | exact | missing | pending | unverified |
+| Ninja Gaiden Sigma 2 | BLUS30380 | none | exact | missing | pending | unverified |
 | LEGO Rock Band | BLUS30382 | 480509 | exact | validated | approved | approved |
 | Kane & Lynch 2: Dog Days | BLUS30383 | 312025 | exact | validated | approved | approved |
 | FIFA Soccer 10 | BLUS30385 | 733700 | exact | validated | approved | approved |
 | Borderlands | BLUS30386 | 679160 | exact | validated | approved | approved |
-| Pinball Hall of Fame: The Williams Collection | BLUS30387 | none | exact | missing_square | pending | unverified |
+| Pinball Hall of Fame: The Williams Collection | BLUS30387 | none | exact | missing | pending | unverified |
 | DreamWorks Madagascar Kartz | BLUS30388 | none | unknown | missing | pending | unverified |
-| Chaotic: Shadow Warriors | BLUS30389 | none | exact | missing_square | pending | unverified |
+| Chaotic: Shadow Warriors | BLUS30389 | none | exact | missing | pending | unverified |
 | Need for Speed: Shift | BLUS30391 | 153998 | exact | validated | approved | approved |
 | BlazBlue: Calamity Trigger | BLUS30392 | 137081 | exact | validated | approved | approved |
 | NBA Live 10 | BLUS30393 | 733715 | exact | validated | approved | approved |
 | Star Wars: The Clone Wars: Republic Heroes | BLUS30394 | 533985 | exact | validated | approved | approved |
 | Front Mission Evolved | BLUS30395 | 526635 | exact | validated | approved | approved |
-| Cabela's Big Game Hunter 2010 | BLUS30396 | none | exact | missing_square | pending | unverified |
-| Disney Sing It: Pop Hits | BLUS30397 | none | exact | missing_square | pending | unverified |
-| Way of the Samurai 3 | BLUS30398 | none | exact | missing_square | pending | unverified |
+| Cabela's Big Game Hunter 2010 | BLUS30396 | none | exact | missing | pending | unverified |
+| Disney Sing It: Pop Hits | BLUS30397 | none | exact | missing | pending | unverified |
+| Way of the Samurai 3 | BLUS30398 | none | exact | missing | pending | unverified |
 | Afrika | BLUS30399 | 733800 | exact | validated | approved | approved |
 | Just Cause 2 | BLUS30400 | 417468 | exact | validated | approved | approved |
 | Prince of Persia: The Forgotten Sands | BLUS30401 | 157459 | exact | validated | approved | approved |
@@ -488,16 +488,16 @@
 | The Saboteur | BLUS30407 | 480438 | exact | validated | approved | approved |
 | Army of Two: The 40th Day | BLUS30408 | 194897 | exact | validated | approved | approved |
 | Cabela's Outdoor Adventures | BLUS30409 | none | unknown | missing | pending | unverified |
-| Marvel vs. Capcom 3: Fate of Two Worlds | BLUS30410 | none | exact | missing_square | pending | unverified |
+| Marvel vs. Capcom 3: Fate of Two Worlds | BLUS30410 | none | exact | missing | pending | unverified |
 | Pure Futbol | BLUS30411 | none | unknown | missing | pending | unverified |
 | WWE SmackDown vs. Raw 2010 | BLUS30412 | 254560 | exact | validated | approved | approved |
 | Dragon Age: Origins | BLUS30415 | 136947 | exact | validated | approved | approved |
 | Final Fantasy XIII | BLUS30416 | 164272 | exact | validated | approved | approved |
-| Grand Slam Tennis 2 | BLUS30417 | none | exact | missing_square | pending | unverified |
+| Grand Slam Tennis 2 | BLUS30417 | none | exact | missing | pending | unverified |
 | Red Dead Redemption | BLUS30418 | 173687 | exact | validated | approved | approved |
 | BioShock 2 | BLUS30420 | 227001 | exact | validated | approved | approved |
 | The Lord of the Rings: War in the North | BLUS30421 | 370758 | exact | validated | approved | approved |
-| IL-2 Sturmovik: Birds of Prey | BLUS30424 | none | exact | missing_square | pending | unverified |
+| IL-2 Sturmovik: Birds of Prey | BLUS30424 | none | exact | missing | pending | unverified |
 | LEGO Indiana Jones 2: The Adventure Continues | BLUS30425 | 158568 | exact | validated | approved | approved |
 | Top Spin 4 | BLUS30427 | 338196 | exact | validated | approved | approved |
 | Catherine | BLUS30428 | 326079 | exact | validated | approved | approved |
@@ -509,31 +509,31 @@
 | Jurassic: The Hunted | BLUS30435 | 537478 | exact | validated | approved | approved |
 | Medal of Honor | BLUS30436 | none | unknown | missing | pending | unverified |
 | LEGO Harry Potter: Years 1-4 | BLUS30437 | 337071 | exact | validated | approved | approved |
-| NHL 2K10 | BLUS30438 | none | exact | missing_square | pending | unverified |
+| NHL 2K10 | BLUS30438 | none | exact | missing | pending | unverified |
 | Dead Rising 2 | BLUS30439 | 139500 | exact | validated | approved | approved |
-| Where the Wild Things Are | BLUS30441 | none | exact | missing_square | pending | unverified |
-| Midnight Club: Los Angeles: Complete Edition | BLUS30442 | none | exact | missing_square | pending | unverified |
+| Where the Wild Things Are | BLUS30441 | none | exact | missing | pending | unverified |
+| Midnight Club: Los Angeles: Complete Edition | BLUS30442 | none | exact | missing | pending | unverified |
 | Demon's Souls | BLUS30443 | none | unknown | missing | pending | unverified |
-| NCAA Basketball 10 | BLUS30444 | none | exact | missing_square | pending | unverified |
+| NCAA Basketball 10 | BLUS30444 | none | exact | missing | pending | unverified |
 | Star Wars: The Force Unleashed: Ultimate Sith Edition | BLUS30445 | 136598 | exact | validated | approved | approved |
 | Scene It? Bright Lights! Big Screen! | BLUS30447 | 733614 | exact | validated | approved | approved |
 | Scene It? Bright Lights! Big Screen! | BLUS30448 | 733614 | exact | validated | approved | approved |
 | Call of Duty: Modern Warfare 2 | BLUS30450 | none | unknown | missing | pending | unverified |
 | Fallout 3: Game of the Year Edition | BLUS30451 | 790840 | exact | missing | pending | unverified |
-| Super Street Fighter IV | BLUS30453 | none | exact | missing_square | pending | unverified |
+| Super Street Fighter IV | BLUS30453 | none | exact | missing | pending | unverified |
 | Fallout 3: Game of the Year Edition | BLUS30455 | 790840 | exact | missing | pending | unverified |
-| Fairytale Fights | BLUS30456 | none | exact | missing_square | pending | unverified |
+| Fairytale Fights | BLUS30456 | none | exact | missing | pending | unverified |
 | Disney TRON: Evolution | BLUS30457 | none | unknown | missing | pending | unverified |
 | Battlefield: Bad Company 2 | BLUS30458 | 417564 | exact | validated | approved | approved |
 | Guitar Hero: Van Halen | BLUS30460 | 480494 | exact | validated | approved | approved |
 | DreamWorks How to Train Your Dragon | BLUS30461 | none | unknown | missing | pending | unverified |
-| Star Ocean: The Last Hope International | BLUS30462 | none | exact | missing_square | pending | unverified |
+| Star Ocean: The Last Hope International | BLUS30462 | none | exact | missing | pending | unverified |
 | Rock Band 3 | BLUS30463 | 826454 | exact | validated | approved | approved |
 | Skate 3 | BLUS30464 | 156812 | exact | validated | approved | approved |
 | Atelier Rorona: The Alchemist of Arland | BLUS30465 | none | unknown | missing | pending | unverified |
 | El Shaddai: Ascension of the Metatron | BLUS30466 | none | unknown | missing | pending | unverified |
-| Prison Break: The Conspiracy | BLUS30467 | none | exact | missing_square | pending | unverified |
-| Legend of the Guardians: The Owls of Ga'Hoole | BLUS30469 | none | exact | missing_square | pending | unverified |
+| Prison Break: The Conspiracy | BLUS30467 | none | exact | missing | pending | unverified |
+| Legend of the Guardians: The Owls of Ga'Hoole | BLUS30469 | none | exact | missing | pending | unverified |
 | Dynasty Warriors: Strikeforce | BLUS30471 | 733646 | exact | validated | approved | approved |
 | Majin and the Forsaken Kingdom | BLUS30472 | 347541 | exact | validated | approved | approved |
 | 2010 FIFA World Cup South Africa | BLUS30474 | 256574 | exact | validated | approved | approved |
@@ -546,24 +546,24 @@
 | Rage | BLUS30485 | 453746 | exact | validated | approved | approved |
 | Guitar Hero: Warriors of Rock | BLUS30487 | 378606 | exact | validated | approved | approved |
 | Tom Clancy's H.A.W.X. 2 | BLUS30488 | 149754 | exact | validated | approved | approved |
-| Tiger Woods PGA Tour 11 | BLUS30489 | none | exact | missing_square | pending | unverified |
+| Tiger Woods PGA Tour 11 | BLUS30489 | none | exact | missing | pending | unverified |
 | 3D Dot Game Heroes | BLUS30490 | 341122 | exact | validated | approved | approved |
 | Resident Evil 5: Gold Edition | BLUS30491 | none | unknown | missing | pending | unverified |
 | Sengoku Basara: Samurai Heroes | BLUS30492 | 208984 | exact | validated | approved | approved |
-| Yakuza 3 | BLUS30494 | none | exact | missing_square | pending | unverified |
+| Yakuza 3 | BLUS30494 | none | exact | missing | pending | unverified |
 | Naruto Shippuden: Ultimate Ninja Storm 2 | BLUS30495 | 228829 | exact | validated | approved | approved |
 | DreamWorks Shrek Forever After | BLUS30496 | none | unknown | missing | pending | unverified |
 | Spider-Man: Shattered Dimensions | BLUS30499 | 136592 | exact | validated | approved | approved |
 | Fallout: New Vegas | BLUS30500 | 193697 | exact | validated | approved | approved |
 | Dishonored | BLUS30501 | 167986 | exact | validated | approved | approved |
-| Warriors: Legends of Troy | BLUS30502 | none | exact | missing_square | pending | unverified |
-| Trinity: Souls of Zill O'll | BLUS30503 | none | exact | missing_square | pending | unverified |
+| Warriors: Legends of Troy | BLUS30502 | none | exact | missing | pending | unverified |
+| Trinity: Souls of Zill O'll | BLUS30503 | none | exact | missing | pending | unverified |
 | Fist of the North Star: Ken's Rage | BLUS30504 | 347150 | exact | validated | approved | approved |
 | Clash of the Titans: The Videogame | BLUS30505 | none | unknown | missing | pending | unverified |
 | Major League Baseball 2K10 | BLUS30506 | none | unknown | missing | pending | unverified |
 | Naughty Bear | BLUS30507 | 560359 | exact | validated | approved | approved |
-| Disney Sing It: Family Hits | BLUS30508 | none | exact | missing_square | pending | unverified |
-| Dragon Age: Origins: Awakening | BLUS30509 | none | exact | missing_square | pending | unverified |
+| Disney Sing It: Family Hits | BLUS30508 | none | exact | missing | pending | unverified |
+| Dragon Age: Origins: Awakening | BLUS30509 | none | exact | missing | pending | unverified |
 | Dungeon Siege III | BLUS30510 | 166252 | exact | validated | approved | approved |
 | F.E.A.R. 3 | BLUS30511 | 384756 | exact | validated | approved | approved |
 | Last Rebellion | BLUS30512 | none | unknown | missing | pending | unverified |
@@ -578,14 +578,14 @@
 | Tom Clancy's Ghost Recon: Future Soldier | BLUS30521 | 149686 | exact | validated | approved | approved |
 | Mortal Kombat | BLUS30522 | none | unknown | missing | pending | unverified |
 | Grand Theft Auto: Episodes from Liberty City | BLUS30524 | 788081 | exact | validated | approved | approved |
-| Marvel Super Hero Squad: The Infinity Gauntlet | BLUS30525 | none | exact | missing_square | pending | unverified |
+| Marvel Super Hero Squad: The Infinity Gauntlet | BLUS30525 | none | exact | missing | pending | unverified |
 | DJ Hero 2 | BLUS30526 | 224466 | exact | validated | approved | approved |
 | Test Drive Unlimited 2 | BLUS30527 | 480387 | exact | validated | approved | approved |
-| Time Crisis: Razing Storm | BLUS30528 | none | exact | missing_square | pending | unverified |
+| Time Crisis: Razing Storm | BLUS30528 | none | exact | missing | pending | unverified |
 | Virtua Tennis 4 | BLUS30529 | 341281 | exact | validated | approved | approved |
 | Homefront | BLUS30530 | 255302 | exact | validated | approved | approved |
 | Spec Ops: The Line | BLUS30531 | 136584 | exact | validated | approved | approved |
-| Brunswick Pro Bowling | BLUS30532 | none | exact | missing_square | pending | unverified |
+| Brunswick Pro Bowling | BLUS30532 | none | exact | missing | pending | unverified |
 | Monopoly Streets | BLUS30533 | 471136 | exact | validated | approved | approved |
 | Star Wars: The Force Unleashed II | BLUS30534 | 141939 | exact | validated | approved | approved |
 | Trinity Universe | BLUS30535 | 543745 | exact | validated | approved | approved |
@@ -597,31 +597,31 @@
 | Tony Hawk: Shred | BLUS30542 | 491403 | exact | validated | approved | approved |
 | Vanquish | BLUS30543 | none | unknown | missing | pending | unverified |
 | Nail'd | BLUS30544 | 406957 | exact | validated | approved | approved |
-| Man vs. Wild with Bear Grylls | BLUS30545 | none | exact | missing_square | pending | unverified |
+| Man vs. Wild with Bear Grylls | BLUS30545 | none | exact | missing | pending | unverified |
 | Madden NFL 11 | BLUS30546 | 733661 | exact | validated | approved | approved |
 | Mindjack | BLUS30547 | 340422 | exact | validated | approved | approved |
-| Saw II: Flesh & Blood | BLUS30548 | none | exact | missing_square | pending | unverified |
-| CSI: Crime Scene Investigation: Fatal Conspiracy | BLUS30549 | none | exact | missing_square | pending | unverified |
+| Saw II: Flesh & Blood | BLUS30548 | none | exact | missing | pending | unverified |
+| CSI: Crime Scene Investigation: Fatal Conspiracy | BLUS30549 | none | exact | missing | pending | unverified |
 | Two Worlds II | BLUS30550 | 713981 | exact | validated | approved | approved |
-| Def Jam: Rapstar | BLUS30551 | none | exact | missing_square | pending | unverified |
-| Truth or Lies | BLUS30553 | none | exact | missing_square | pending | unverified |
+| Def Jam: Rapstar | BLUS30551 | none | exact | missing | pending | unverified |
+| Truth or Lies | BLUS30553 | none | exact | missing | pending | unverified |
 | L.A. Noire | BLUS30554 | 193686 | exact | validated | approved | approved |
-| Apache: Air Assault | BLUS30555 | none | exact | missing_square | pending | unverified |
+| Apache: Air Assault | BLUS30555 | none | exact | missing | pending | unverified |
 | Max Payne 3 | BLUS30557 | 193687 | exact | validated | approved | approved |
 | Enslaved: Odyssey to the West | BLUS30558 | 574226 | exact | validated | approved | approved |
 | de Blob 2 | BLUS30559 | 140530 | exact | validated | approved | approved |
 | NCAA Football 11 | BLUS30560 | 212465 | exact | validated | approved | approved |
-| Monster Jam: Path of Destruction | BLUS30561 | none | exact | missing_square | pending | unverified |
+| Monster Jam: Path of Destruction | BLUS30561 | none | exact | missing | pending | unverified |
 | Bodycount | BLUS30562 | none | unknown | missing | pending | unverified |
 | Cabela's Dangerous Hunts 2011 | BLUS30563 | 733584 | exact | validated | approved | approved |
-| Cabela's North American Adventures | BLUS30564 | none | exact | missing_square | pending | unverified |
+| Cabela's North American Adventures | BLUS30564 | none | exact | missing | pending | unverified |
 | Silent Hill: Downpour | BLUS30565 | 146630 | exact | validated | approved | approved |
 | Need for Speed: Hot Pursuit | BLUS30566 | 154000 | exact | validated | approved | approved |
 | EA Sports MMA | BLUS30567 | 347152 | exact | validated | approved | approved |
-| NHL 11 | BLUS30568 | none | exact | missing_square | pending | unverified |
+| NHL 11 | BLUS30568 | none | exact | missing | pending | unverified |
 | You Don't Know Jack | BLUS30569 | none | unknown | missing | pending | unverified |
 | Rapala Pro Bass Fishing | BLUS30570 | 733669 | exact | validated | approved | approved |
-| Racquet Sports | BLUS30571 | none | exact | missing_square | pending | unverified |
+| Racquet Sports | BLUS30571 | none | exact | missing | pending | unverified |
 | EA Sports Active 2: Personal Trainer | BLUS30572 | none | unknown | missing | pending | unverified |
 | Green Day: Rock Band | BLUS30573 | 774942 | exact | validated | approved | approved |
 | NBA 2K11 | BLUS30574 | 641177 | exact | validated | approved | approved |
@@ -631,7 +631,7 @@
 | Hasbro Family Game Night 3 | BLUS30578 | 733535 | exact | validated | approved | approved |
 | Shift 2: Unleashed | BLUS30580 | 689569 | exact | validated | approved | approved |
 | Dragon Ball: Raging Blast 2 | BLUS30581 | 226683 | exact | validated | approved | approved |
-| Knights Contract | BLUS30582 | none | exact | missing_square | pending | unverified |
+| Knights Contract | BLUS30582 | none | exact | missing | pending | unverified |
 | DC Universe Online | BLUS30583 | 676162 | exact | validated | approved | approved |
 | Red Faction: Armageddon | BLUS30585 | 684204 | exact | validated | approved | approved |
 | Zumba Fitness | BLUS30587 | none | unknown | missing | pending | unverified |
@@ -639,10 +639,10 @@
 | Call of Duty: Black Ops | BLUS30591 | 352797 | exact | validated | approved | approved |
 | NBA Elite 11 | BLUS30592 | none | unknown | missing | pending | unverified |
 | The Lord of the Rings: Aragorn's Quest | BLUS30593 | 733717 | exact | validated | approved | approved |
-| Yoostar 2: In the Movies | BLUS30596 | none | unknown | missing_game | pending | unverified |
+| Yoostar 2: In the Movies | BLUS30596 | none | unknown | missing | pending | unverified |
 | John Daly's ProStroke Golf | BLUS30597 | none | unknown | missing | pending | unverified |
-| Blood Drive | BLUS30602 | none | exact | missing_square | pending | unverified |
-| Disney Sing It: Party Hits | BLUS30603 | none | exact | missing_square | pending | unverified |
+| Blood Drive | BLUS30602 | none | exact | missing | pending | unverified |
+| Disney Sing It: Party Hits | BLUS30603 | none | exact | missing | pending | unverified |
 | NASCAR 2011: The Game | BLUS30604 | none | unknown | missing | pending | unverified |
 | Create | BLUS30606 | 550327 | exact | validated | approved | approved |
 | Alice: Madness Returns | BLUS30607 | 136761 | exact | validated | approved | approved |
@@ -657,40 +657,40 @@
 | DreamWorks The Penguins of Madagascar: Dr. Blowhole Returns: Again! | BLUS30616 | none | unknown | missing | pending | unverified |
 | WWE SmackDown vs. Raw 2011 | BLUS30621 | 561511 | exact | validated | approved | approved |
 | Power Gig: Rise of the SixString | BLUS30622 | none | unknown | missing | pending | unverified |
-| Rock Band: Country Track Pack 2 | BLUS30623 | none | exact | missing | pending | unverified |
+| Rock Band: Country Track Pack 2 | BLUS30623 | none | exact | missing_square | pending | unverified |
 | Dead Space 2 | BLUS30624 | 193716 | exact | validated | approved | approved |
 | Fallout: New Vegas | BLUS30626 | 193697 | exact | validated | approved | approved |
 | Fallout: New Vegas | BLUS30627 | 193697 | exact | validated | approved | approved |
 | BioShock Infinite | BLUS30629 | 193735 | exact | validated | approved | approved |
-| FIFA Soccer 11 | BLUS30630 | none | exact | missing | pending | unverified |
+| FIFA Soccer 11 | BLUS30630 | none | exact | missing_square | pending | unverified |
 | Crysis 2 | BLUS30631 | 721290 | exact | validated | approved | approved |
 | Anarchy Reigns | BLUS30632 | 733517 | exact | validated | approved | approved |
-| Deadliest Catch: Sea of Chaos | BLUS30633 | none | exact | missing | pending | unverified |
+| Deadliest Catch: Sea of Chaos | BLUS30633 | none | exact | missing_square | pending | unverified |
 | DreamWorks Kung Fu Panda 2 | BLUS30634 | none | unknown | missing | pending | unverified |
 | Venetica | BLUS30636 | 142729 | exact | validated | approved | approved |
 | Call of Duty: Black Ops | BLUS30638 | 352797 | exact | validated | approved | approved |
-| Ar tonelico Qoga: Knell of Ar Ciel | BLUS30639 | none | exact | missing | pending | unverified |
-| Lucha Libre AAA: Héroes del Ring | BLUS30640 | none | exact | missing | pending | unverified |
+| Ar tonelico Qoga: Knell of Ar Ciel | BLUS30639 | none | exact | missing_square | pending | unverified |
+| Lucha Libre AAA: Héroes del Ring | BLUS30640 | none | exact | missing_square | pending | unverified |
 | The Cursed Crusade | BLUS30641 | 443250 | exact | validated | approved | approved |
 | Captain America: Super Soldier | BLUS30642 | 480363 | exact | validated | approved | approved |
-| Yakuza 4 | BLUS30643 | none | exact | missing | pending | unverified |
+| Yakuza 4 | BLUS30643 | none | exact | missing_square | pending | unverified |
 | Dragon Age II | BLUS30645 | 450211 | exact | validated | approved | approved |
 | Dragon Age: Origins: Ultimate Edition | BLUS30649 | 142820 | exact | validated | approved | approved |
 | Mass Effect 2 | BLUS30650 | 137239 | exact | validated | approved | approved |
 | Bulletstorm | BLUS30651 | 138126 | exact | validated | approved | approved |
 | No More Heroes: Heroes' Paradise | BLUS30652 | 252792 | exact | validated | approved | approved |
 | Shadows of the Damned | BLUS30653 | 347543 | exact | validated | approved | approved |
-| NeverDead | BLUS30654 | none | exact | missing | pending | unverified |
-| MotoGP 10/11 | BLUS30656 | none | exact | missing | pending | unverified |
-| Rock of the Dead | BLUS30658 | none | exact | missing | pending | unverified |
+| NeverDead | BLUS30654 | none | exact | missing_square | pending | unverified |
+| MotoGP 10/11 | BLUS30656 | none | exact | missing_square | pending | unverified |
+| Rock of the Dead | BLUS30658 | none | exact | missing_square | pending | unverified |
 | Ben 10: Ultimate Alien: Cosmic Destruction | BLUS30663 | 169723 | exact | validated | approved | approved |
-| Get Fit with Mel B | BLUS30664 | none | exact | missing | pending | unverified |
-| Nat Geo Challenge! Wild Life | BLUS30665 | none | exact | missing | pending | unverified |
+| Get Fit with Mel B | BLUS30664 | none | exact | missing_square | pending | unverified |
+| Nat Geo Challenge! Wild Life | BLUS30665 | none | exact | missing_square | pending | unverified |
 | Saints Row: The Third | BLUS30666 | 193730 | exact | validated | approved | approved |
-| Fit in Six | BLUS30667 | none | exact | missing | pending | unverified |
+| Fit in Six | BLUS30667 | none | exact | missing_square | pending | unverified |
 | Child of Eden | BLUS30669 | 560782 | exact | validated | approved | approved |
 | Rocksmith | BLUS30670 | none | unknown | missing | pending | unverified |
-| Green Lantern: Rise of the Manhunters | BLUS30674 | none | exact | missing | pending | unverified |
+| Green Lantern: Rise of the Manhunters | BLUS30674 | none | exact | missing_square | pending | unverified |
 | Rango | BLUS30678 | 614700 | exact | validated | approved | approved |
 | Transformers: Fall of Cybertron | BLUS30681 | 136646 | exact | validated | approved | approved |
 | Grand Theft Auto IV & Episodes from Liberty City | BLUS30682 | none | unknown | missing | pending | unverified |
@@ -700,25 +700,25 @@
 | Earth Defense Force: Insect Armageddon | BLUS30688 | 142436 | exact | validated | approved | approved |
 | NBA 2K11 | BLUS30689 | 641177 | exact | validated | approved | approved |
 | Dynasty Warriors 7 | BLUS30690 | none | unknown | missing | pending | unverified |
-| UFC Personal Trainer: The Ultimate Fitness System | BLUS30693 | none | exact | missing | pending | unverified |
-| Mayhem | BLUS30694 | none | exact | missing | pending | unverified |
+| UFC Personal Trainer: The Ultimate Fitness System | BLUS30693 | none | exact | missing_square | pending | unverified |
+| Mayhem | BLUS30694 | none | exact | missing_square | pending | unverified |
 | NBA Jam | BLUS30696 | none | unknown | missing | pending | unverified |
 | Michael Jackson: The Experience | BLUS30697 | 715599 | exact | validated | approved | approved |
 | Naughty Bear: Gold Edition | BLUS30700 | 377491 | exact | validated | approved | approved |
 | Hyperdimension Neptunia | BLUS30701 | 411177 | exact | validated | approved | approved |
-| Dynasty Warriors: Gundam 3 | BLUS30703 | none | exact | missing | pending | unverified |
+| Dynasty Warriors: Gundam 3 | BLUS30703 | none | exact | missing_square | pending | unverified |
 | Operation Flashpoint: Red River | BLUS30704 | 430912 | exact | validated | approved | approved |
 | Tiger Woods PGA Tour 12 | BLUS30705 | none | unknown | missing | pending | unverified |
 | Supremacy MMA | BLUS30706 | none | unknown | missing | pending | unverified |
-| MX vs. ATV Alive | BLUS30707 | none | exact | missing | pending | unverified |
+| MX vs. ATV Alive | BLUS30707 | none | exact | missing_square | pending | unverified |
 | Transformers: Dark of the Moon | BLUS30709 | 136644 | exact | validated | approved | approved |
 | Kingdoms of Amalur: Reckoning | BLUS30710 | 143175 | exact | validated | approved | approved |
 | Red Dead Redemption: Undead Nightmare | BLUS30711 | 193690 | exact | validated | approved | approved |
 | Mafia II: Director's Cut | BLUS30712 | none | unknown | missing | pending | unverified |
 | Days of Thunder: NASCAR Edition | BLUS30716 | none | unknown | missing | pending | unverified |
 | Dead Space 2 | BLUS30717 | 193716 | exact | validated | approved | approved |
-| The Tomb Raider Trilogy | BLUS30718 | none | exact | missing | pending | unverified |
-| Major League Baseball 2K11 | BLUS30719 | none | exact | missing | pending | unverified |
+| The Tomb Raider Trilogy | BLUS30718 | none | exact | missing_square | pending | unverified |
+| Major League Baseball 2K11 | BLUS30719 | none | exact | missing_square | pending | unverified |
 | Dragon's Dogma | BLUS30720 | 338698 | exact | validated | approved | approved |
 | Asura's Wrath | BLUS30721 | 167367 | exact | validated | approved | approved |
 | Street Fighter X Tekken | BLUS30722 | 139518 | exact | validated | approved | approved |
@@ -726,30 +726,30 @@
 | DiRT 3 | BLUS30724 | 141447 | exact | validated | approved | approved |
 | Disney/Pixar Cars 2 | BLUS30725 | none | unknown | missing | pending | unverified |
 | Disney Phineas and Ferb: Across the 2nd Dimension | BLUS30726 | none | unknown | missing | pending | unverified |
-| Disgaea 4: A Promise Unforgotten | BLUS30727 | none | exact | missing | pending | unverified |
+| Disgaea 4: A Promise Unforgotten | BLUS30727 | none | exact | missing_square | pending | unverified |
 | London 2012 | BLUS30728 | none | unknown | missing | pending | unverified |
 | Binary Domain | BLUS30729 | 142426 | exact | validated | approved | approved |
 | DreamWorks Puss in Boots | BLUS30731 | none | unknown | missing | pending | unverified |
 | Portal 2 | BLUS30732 | 137241 | exact | validated | approved | approved |
-| Dance on Broadway | BLUS30734 | none | exact | missing | pending | unverified |
+| Dance on Broadway | BLUS30734 | none | exact | missing_square | pending | unverified |
 | Atelier Totori: The Adventurer of Arland | BLUS30735 | none | unknown | missing | pending | unverified |
 | Soulcalibur V | BLUS30736 | 255284 | exact | validated | approved | approved |
 | UFC Undisputed 3 | BLUS30738 | 733807 | exact | validated | approved | approved |
 | Top Gun | BLUS30739 | none | unknown | missing | pending | unverified |
-| Winter Stars | BLUS30740 | none | exact | missing | pending | unverified |
+| Winter Stars | BLUS30740 | none | exact | missing_square | pending | unverified |
 | The Darkness II | BLUS30743 | 141187 | exact | validated | approved | approved |
 | LEGO Pirates of the Caribbean: The Video Game | BLUS30744 | 152844 | exact | validated | approved | approved |
 | NCAA Football 12 | BLUS30745 | none | unknown | missing | pending | unverified |
-| X-Men: Destiny | BLUS30746 | none | exact | missing | pending | unverified |
-| The Adventures of Tintin: The Game | BLUS30747 | none | exact | missing | pending | unverified |
+| X-Men: Destiny | BLUS30746 | none | exact | missing_square | pending | unverified |
+| The Adventures of Tintin: The Game | BLUS30747 | none | exact | missing_square | pending | unverified |
 | Resident Evil: Operation Raccoon City | BLUS30750 | 145513 | exact | validated | approved | approved |
 | Tiger Woods PGA Tour 12 | BLUS30752 | none | unknown | missing | pending | unverified |
-| Generator Rex: Agent of Providence | BLUS30753 | none | exact | missing | pending | unverified |
+| Generator Rex: Agent of Providence | BLUS30753 | none | exact | missing_square | pending | unverified |
 | Prince of Persia Trilogy | BLUS30754 | none | unknown | missing | pending | unverified |
 | GoldenEye 007: Reloaded | BLUS30755 | 148185 | exact | validated | approved | approved |
 | Prototype 2 | BLUS30756 | 451220 | exact | validated | approved | approved |
 | Need for Speed: The Run | BLUS30757 | 154002 | exact | validated | approved | approved |
-| Red Dead Redemption: Game of the Year Edition | BLUS30758 | none | exact | missing | pending | unverified |
+| Red Dead Redemption: Game of the Year Edition | BLUS30758 | none | exact | missing_square | pending | unverified |
 | Rune Factory: Tides of Destiny | BLUS30759 | 387152 | exact | validated | approved | approved |
 | Spider-Man: Edge of Time | BLUS30760 | 480384 | exact | validated | approved | approved |
 | Tom Clancy's Splinter Cell Trilogy | BLUS30761 | none | unknown | missing | pending | unverified |
@@ -757,7 +757,7 @@
 | Dead Rising 2: Off the Record | BLUS30763 | 139499 | exact | validated | approved | approved |
 | Devil May Cry: HD Collection | BLUS30764 | 201586 | exact | validated | approved | approved |
 | ABC Wipeout 2 | BLUS30765 | none | unknown | missing | pending | unverified |
-| Tekken Hybrid | BLUS30766 | none | exact | missing | pending | unverified |
+| Tekken Hybrid | BLUS30766 | none | exact | missing_square | pending | unverified |
 | Dragon's Crown | BLUS30767 | 170228 | exact | validated | approved | approved |
 | Harry Potter and the Deathly Hallows: Part 2 | BLUS30768 | 480379 | exact | validated | approved | approved |
 | Bleach: Soul Resurrección | BLUS30769 | none | unknown | missing | pending | unverified |
@@ -771,14 +771,14 @@
 | Skylanders: Spyro's Adventure | BLUS30779 | 657758 | exact | validated | approved | approved |
 | The Bureau: XCOM Declassified | BLUS30780 | 140212 | exact | validated | approved | approved |
 | Dark Souls | BLUS30782 | 208682 | exact | validated | approved | approved |
-| White Knight Chronicles II | BLUS30784 | none | exact | missing | pending | unverified |
-| Get Up and Dance | BLUS30785 | none | exact | missing | pending | unverified |
+| White Knight Chronicles II | BLUS30784 | none | exact | missing_square | pending | unverified |
+| Get Up and Dance | BLUS30785 | none | exact | missing_square | pending | unverified |
 | Grease Dance | BLUS30786 | none | unknown | missing | pending | unverified |
 | Ultimate Marvel vs. Capcom 3 | BLUS30787 | 139068 | exact | validated | approved | approved |
 | Dead Island | BLUS30790 | 159166 | exact | validated | approved | approved |
-| NHL 12 | BLUS30791 | none | exact | missing | pending | unverified |
+| NHL 12 | BLUS30791 | none | exact | missing_square | pending | unverified |
 | Naruto Shippuden: Ultimate Ninja Storm Generations | BLUS30792 | 831104 | exact | validated | approved | approved |
-| Super Street Fighter IV: Arcade Edition | BLUS30793 | none | exact | missing | pending | unverified |
+| Super Street Fighter IV: Arcade Edition | BLUS30793 | none | exact | missing_square | pending | unverified |
 | LEGO Harry Potter: Years 5-7 | BLUS30794 | 337073 | exact | validated | approved | approved |
 | Call of Juarez: The Cartel | BLUS30795 | 660854 | exact | validated | approved | approved |
 | Sniper: Ghost Warrior | BLUS30796 | 154059 | exact | validated | approved | approved |
@@ -790,17 +790,17 @@
 | The Sims 3: Pets | BLUS30803 | 559498 | exact | validated | approved | approved |
 | Syndicate | BLUS30804 | none | unknown | missing | pending | unverified |
 | PES 2012: Pro Evolution Soccer | BLUS30805 | none | unknown | missing | pending | unverified |
-| NASCAR Unleashed | BLUS30806 | none | exact | missing | pending | unverified |
+| NASCAR Unleashed | BLUS30806 | none | exact | missing_square | pending | unverified |
 | Assassin's Creed: Revelations | BLUS30808 | 227523 | exact | validated | approved | approved |
 | FIFA Soccer 12 | BLUS30809 | 733701 | exact | validated | approved | approved |
 | Silent Hill: HD Collection | BLUS30810 | 341969 | exact | validated | approved | approved |
 | Motionsports Adrenaline | BLUS30812 | none | unknown | missing | pending | unverified |
-| Marvel Super Hero Squad: Comic Combat | BLUS30813 | none | exact | missing | pending | unverified |
+| Marvel Super Hero Squad: Comic Combat | BLUS30813 | none | exact | missing_square | pending | unverified |
 | Adidas miCoach | BLUS30815 | none | unknown | missing | pending | unverified |
 | Just Dance Kids 2 | BLUS30816 | 591205 | exact | validated | approved | approved |
-| Cabela's Survival: Shadows of Katmai | BLUS30819 | none | exact | missing | pending | unverified |
-| uDraw Studio: Instant Artist | BLUS30821 | none | exact | missing | pending | unverified |
-| Ben 10: Galactic Racing | BLUS30822 | none | exact | missing | pending | unverified |
+| Cabela's Survival: Shadows of Katmai | BLUS30819 | none | exact | missing_square | pending | unverified |
+| uDraw Studio: Instant Artist | BLUS30821 | none | exact | missing_square | pending | unverified |
+| Ben 10: Galactic Racing | BLUS30822 | none | exact | missing_square | pending | unverified |
 | Dragon Ball Z: Ultimate Tenkaichi | BLUS30823 | 225338 | exact | validated | approved | approved |
 | Family Guy: Back to the Multiverse | BLUS30824 | 375175 | exact | validated | approved | approved |
 | Pictionary: Ultimate Edition | BLUS30825 | none | unknown | missing | pending | unverified |
@@ -819,22 +819,22 @@
 | NCIS: Based on the TV Series | BLUS30840 | none | unknown | missing | pending | unverified |
 | WWE '12 | BLUS30841 | 254563 | exact | validated | approved | approved |
 | Test Drive: Ferrari Racing Legends | BLUS30842 | 320213 | exact | validated | approved | approved |
-| Cabela's Big Game Hunter 2012 | BLUS30843 | none | exact | missing | pending | unverified |
-| Cabela's Adventure Camp | BLUS30844 | none | exact | missing | pending | unverified |
+| Cabela's Big Game Hunter 2012 | BLUS30843 | none | exact | missing_square | pending | unverified |
+| Cabela's Adventure Camp | BLUS30844 | none | exact | missing_square | pending | unverified |
 | The King of Fighters XIII | BLUS30845 | 136726 | exact | validated | approved | approved |
 | Happy Feet Two | BLUS30846 | none | unknown | missing | pending | unverified |
 | Metal Gear Solid: HD Collection | BLUS30847 | 162788 | exact | validated | approved | approved |
 | SSX | BLUS30849 | none | unknown | missing | pending | unverified |
 | Air Conflicts: Secret Wars | BLUS30850 | 141719 | exact | validated | approved | approved |
-| National Geographic: Challenge! | BLUS30851 | none | exact | missing | pending | unverified |
+| National Geographic: Challenge! | BLUS30851 | none | exact | missing_square | pending | unverified |
 | Plants vs. Zombies | BLUS30852 | 415373 | exact | validated | approved | approved |
 | Mass Effect 3 | BLUS30853 | 341657 | exact | validated | approved | approved |
-| Tiger Woods PGA Tour 13 | BLUS30854 | none | exact | missing | pending | unverified |
+| Tiger Woods PGA Tour 13 | BLUS30854 | none | exact | missing_square | pending | unverified |
 | Resident Evil 6 | BLUS30855 | 137703 | exact | validated | approved | approved |
-| Heavy Fire: Afghanistan | BLUS30856 | none | exact | missing | pending | unverified |
-| Top Gun: Hard Lock | BLUS30858 | none | exact | missing | pending | unverified |
+| Heavy Fire: Afghanistan | BLUS30856 | none | exact | missing_square | pending | unverified |
+| Top Gun: Hard Lock | BLUS30858 | none | exact | missing_square | pending | unverified |
 | Aliens: Colonial Marines | BLUS30862 | 142412 | exact | validated | approved | approved |
-| Champion Jockey: G1 Jockey & Gallop Racer | BLUS30863 | none | exact | missing | pending | unverified |
+| Champion Jockey: G1 Jockey & Gallop Racer | BLUS30863 | none | exact | missing_square | pending | unverified |
 | Bejeweled 3 | BLUS30865 | 173139 | exact | validated | approved | approved |
 | BlazBlue: Continuum Shift Extend | BLUS30869 | 818711 | exact | validated | approved | approved |
 | Rocksmith | BLUS30871 | none | unknown | missing | pending | unverified |
@@ -846,8 +846,8 @@
 | Call of Duty: Modern Warfare 3 | BLUS30887 | none | unknown | missing | pending | unverified |
 | Fallout: New Vegas: Ultimate Edition | BLUS30888 | none | unknown | missing | pending | unverified |
 | Fallout: New Vegas: Ultimate Edition | BLUS30889 | none | unknown | missing | pending | unverified |
-| Tiger Woods PGA Tour 13 | BLUS30891 | none | exact | missing | pending | unverified |
-| Jimmie Johnson's Anything with an Engine | BLUS30897 | none | exact | missing | pending | unverified |
+| Tiger Woods PGA Tour 13 | BLUS30891 | none | exact | missing_square | pending | unverified |
+| Jimmie Johnson's Anything with an Engine | BLUS30897 | none | exact | missing_square | pending | unverified |
 | L.A. Noire: The Complete Edition | BLUS30898 | none | unknown | missing | pending | unverified |
 | Just Dance 3 | BLUS30899 | 591216 | exact | validated | approved | approved |
 | Hyperdimension Neptunia mk2 | BLUS30901 | 321190 | exact | validated | approved | approved |
@@ -856,7 +856,7 @@
 | Order Up!! | BLUS30904 | none | unknown | missing | pending | unverified |
 | Assassin's Creed: Revelations | BLUS30905 | 227523 | exact | validated | approved | approved |
 | Disney/Pixar Brave | BLUS30907 | none | unknown | missing | pending | unverified |
-| Summer Stars 2012 | BLUS30908 | none | exact | missing | pending | unverified |
+| Summer Stars 2012 | BLUS30908 | none | exact | missing_square | pending | unverified |
 | Deadliest Warrior: Ancient Combat | BLUS30911 | none | unknown | missing | pending | unverified |
 | Battleship | BLUS30913 | none | unknown | missing | pending | unverified |
 | Just Dance 3 | BLUS30914 | 591216 | exact | validated | approved | approved |
@@ -869,9 +869,9 @@
 | Jeopardy! | BLUS30924 | none | unknown | missing | pending | unverified |
 | Sleeping Dogs | BLUS30927 | 181444 | exact | validated | approved | approved |
 | Major League Baseball 2K12 | BLUS30931 | none | unknown | missing | pending | unverified |
-| NASCAR the Game: Inside Line | BLUS30932 | none | exact | missing | pending | unverified |
+| NASCAR the Game: Inside Line | BLUS30932 | none | exact | missing_square | pending | unverified |
 | Star Trek | BLUS30935 | none | unknown | missing | pending | unverified |
-| Defiance | BLUS30936 | none | exact | missing | pending | unverified |
+| Defiance | BLUS30936 | none | exact | missing_square | pending | unverified |
 | Zone of the Enders HD Collection | BLUS30937 | 590071 | exact | validated | approved | approved |
 | DiRT Showdown | BLUS30938 | 193718 | exact | validated | approved | approved |
 | Game of Thrones | BLUS30939 | 376655 | exact | validated | approved | approved |
@@ -898,13 +898,13 @@
 | Persona 4 Arena | BLUS30985 | 144842 | exact | validated | approved | approved |
 | Medal of Honor: Warfighter | BLUS30990 | 166304 | exact | validated | approved | approved |
 | Assassin's Creed III | BLUS30991 | 193699 | exact | validated | approved | approved |
-| Enemy Front | BLUS30996 | none | exact | missing | pending | unverified |
+| Enemy Front | BLUS30996 | none | exact | missing_square | pending | unverified |
 | Dragon Age: Inquisition | BLUS30997 | 193720 | exact | validated | approved | approved |
 | FIFA Soccer 13 | BLUS30998 | 730880 | exact | validated | approved | approved |
 | Castlevania: Lords of Shadow 2 | BLUS30999 | 137448 | exact | validated | approved | approved |
-| Heavy Fire: Shattered Spear | BLUS31000 | none | exact | missing | pending | unverified |
+| Heavy Fire: Shattered Spear | BLUS31000 | none | exact | missing_square | pending | unverified |
 | Tekken Tag Tournament 2 | BLUS31002 | 139515 | exact | validated | approved | approved |
-| NHL 13 | BLUS31003 | none | exact | missing | pending | unverified |
+| NHL 13 | BLUS31003 | none | exact | missing_square | pending | unverified |
 | Los Caballeros del Zodiaco: Batalla por el Santuario ~ Os Cavaleiros do Zodíaco: Batalha do Santuário | BLUS31004 | none | unknown | missing | pending | unverified |
 | Tales of Xillia | BLUS31006 | 559699 | exact | validated | approved | approved |
 | Mugen Souls | BLUS31007 | 851989 | exact | validated | approved | approved |
@@ -914,7 +914,7 @@
 | Remember Me | BLUS31012 | none | unknown | missing | pending | unverified |
 | F1 2012 | BLUS31014 | 270713 | exact | validated | approved | approved |
 | WWE '13 | BLUS31015 | 254583 | exact | validated | approved | approved |
-| Ben 10: Omniverse | BLUS31017 | none | exact | missing | pending | unverified |
+| Ben 10: Omniverse | BLUS31017 | none | exact | missing_square | pending | unverified |
 | Injustice: Gods Among Us | BLUS31018 | 193722 | exact | validated | approved | approved |
 | Damage Inc.: Pacific Squadron WWII | BLUS31019 | none | unknown | missing | pending | unverified |
 | Lost Planet 3 | BLUS31020 | 142942 | exact | validated | approved | approved |
@@ -924,7 +924,7 @@
 | F1 Race Stars | BLUS31027 | 270727 | exact | validated | approved | approved |
 | NBA 2K13 | BLUS31028 | 733714 | exact | validated | approved | approved |
 | PES 2013: Pro Evolution Soccer | BLUS31029 | none | unknown | missing | pending | unverified |
-| Cabela's Hunting Expeditions | BLUS31030 | none | exact | missing | pending | unverified |
+| Cabela's Hunting Expeditions | BLUS31030 | none | exact | missing_square | pending | unverified |
 | Rocksmith | BLUS31031 | none | unknown | missing | pending | unverified |
 | Just Dance 4 | BLUS31033 | 709775 | exact | validated | approved | approved |
 | Tomb Raider | BLUS31036 | none | unknown | missing | pending | unverified |
@@ -940,7 +940,7 @@
 | Angry Birds Trilogy | BLUS31054 | 559110 | exact | validated | approved | approved |
 | Grid 2 | BLUS31055 | 800692 | exact | validated | approved | approved |
 | Middle-Earth: Shadow of Mordor | BLUS31059 | 341655 | exact | validated | approved | approved |
-| NHL 13 | BLUS31060 | none | exact | missing | pending | unverified |
+| NHL 13 | BLUS31060 | none | exact | missing_square | pending | unverified |
 | Saints Row: The Third: The Full Package | BLUS31062 | none | unknown | missing | pending | unverified |
 | Tiger Woods PGA Tour 14 | BLUS31063 | none | unknown | missing | pending | unverified |
 | Deadly Premonition: The Director's Cut | BLUS31064 | 156776 | exact | validated | approved | approved |
