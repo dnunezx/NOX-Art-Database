@@ -1614,10 +1614,17 @@
   },
   {
     "title_id": "BLUS30058",
-    "selected_asset_id": null,
+    "selected_asset_id": 884958,
     "confidence": "exact",
-    "selection": null,
-    "previews": []
+    "selection": "ranked",
+    "previews": [
+      {
+        "asset_id": 884958,
+        "url": "https://cdn2.steamgriddb.com/grid/65e5db56fced2483ff6b99267ac26374.png",
+        "score": 0.0,
+        "page": "https://www.steamgriddb.com/grid/884958"
+      }
+    ]
   },
   {
     "title_id": "BLUS30060",

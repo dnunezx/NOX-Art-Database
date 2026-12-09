@@ -89,6 +89,7 @@ Original creators, contributors and game publishers retain their rights.
 | BLUS30055 | The Orange Box | Godblessica | [#488959](https://www.steamgriddb.com/grid/488959) |
 | BLUS30056 | Mercenaries 2: World in Flames | mr.empacotado | [#854446](https://www.steamgriddb.com/grid/854446) |
 | BLUS30057 | Army of Two | Imatination | [#207033](https://www.steamgriddb.com/grid/207033) |
+| BLUS30058 | Dynasty Warriors: Gundam | Gundamguy2255 | [#884958](https://www.steamgriddb.com/grid/884958) |
 | BLUS30061 | Burnout Paradise | fia | [#567814](https://www.steamgriddb.com/grid/567814) |
 | BLUS30063 | Clive Barker's Jericho | FrostWolf | [#157271](https://www.steamgriddb.com/grid/157271) |
 | BLUS30064 | DiRT | leburn98 | [#667949](https://www.steamgriddb.com/grid/667949) |

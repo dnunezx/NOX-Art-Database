@@ -2329,7 +2329,17 @@
         "dynasty warriors gundam"
       ],
       "release_year": null
-    }
+    },
+    "asset_id": 884958,
+    "asset_selection": "ranked",
+    "previews": [
+      {
+        "asset_id": 884958,
+        "url": "https://cdn2.steamgriddb.com/grid/65e5db56fced2483ff6b99267ac26374.png",
+        "score": 0.0,
+        "page": "https://www.steamgriddb.com/grid/884958"
+      }
+    ]
   },
   "BLUS30060": {
     "game_id": 5259773,

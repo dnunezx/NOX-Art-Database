@@ -841,6 +841,16 @@
       "artwork": "art/BLUS30057.png",
       "sha256": "3f703341bb8682805a54a6d8d97cc1bb7f7502e2e79964c6f8f9e4d4e59529c3"
     },
+    "BLUS30058": {
+      "title": "Dynasty Warriors: Gundam",
+      "creator": "Gundamguy2255",
+      "provider": "SteamGridDB",
+      "source_page": "https://www.steamgriddb.com/grid/884958",
+      "source_url": "https://cdn2.steamgriddb.com/grid/65e5db56fced2483ff6b99267ac26374.png",
+      "asset_id": 884958,
+      "artwork": "art/BLUS30058.png",
+      "sha256": "10069ec79c28d96198c13f9b989953c902e010f84c2e0d5489b3bb4c089936ec"
+    },
     "BLUS30061": {
       "title": "Burnout Paradise",
       "creator": "fia",

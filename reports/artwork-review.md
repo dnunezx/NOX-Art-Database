@@ -12,7 +12,7 @@ Conclusive matches that pass validation are approved automatically. Only inconcl
 
 No entries in this section yet.
 
-## Approved artwork (690)
+## Approved artwork (691)
 
 | Preview | Game | Title ID | Approval | Contributor / source |
 |---|---|---|---|---|
@@ -201,6 +201,7 @@ No entries in this section yet.
 | [![BLUS30536](../thumbnails/BLUS30536.png)](../art/BLUS30536.png) | Driver: San Francisco | `BLUS30536` | automatic | Devin<br>[asset #141194](https://www.steamgriddb.com/grid/141194) |
 | [![BLUS30510](../thumbnails/BLUS30510.png)](../art/BLUS30510.png) | Dungeon Siege III | `BLUS30510` | automatic | FrostWolf<br>[asset #166252](https://www.steamgriddb.com/grid/166252) |
 | [![BLUS30110](../thumbnails/BLUS30110.png)](../art/BLUS30110.png) | Dynasty Warriors 6 | `BLUS30110` | automatic | Shiios42<br>[asset #350037](https://www.steamgriddb.com/grid/350037) |
+| [![BLUS30058](../thumbnails/BLUS30058.png)](../art/BLUS30058.png) | Dynasty Warriors: Gundam | `BLUS30058` | automatic | Gundamguy2255<br>[asset #884958](https://www.steamgriddb.com/grid/884958) |
 | [![BLUS30288](../thumbnails/BLUS30288.png)](../art/BLUS30288.png) | Dynasty Warriors: Gundam 2 | `BLUS30288` | automatic | BoogiePunk<br>[asset #807937](https://www.steamgriddb.com/grid/807937) |
 | [![BLUS30471](../thumbnails/BLUS30471.png)](../art/BLUS30471.png) | Dynasty Warriors: Strikeforce | `BLUS30471` | automatic | Mentos0723<br>[asset #733646](https://www.steamgriddb.com/grid/733646) |
 | [![BLUS30567](../thumbnails/BLUS30567.png)](../art/BLUS30567.png) | EA Sports MMA | `BLUS30567` | automatic | Shiios42<br>[asset #347152](https://www.steamgriddb.com/grid/347152) |

@@ -2995,6 +2995,16 @@
     "message": "Existing artwork preserved"
   },
   {
+    "title_id": "BLUS30058",
+    "status": "generated",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "format": "PNG",
+    "warnings": []
+  },
+  {
     "title_id": "BLUS30061",
     "status": "preserved",
     "message": "Existing artwork preserved"
