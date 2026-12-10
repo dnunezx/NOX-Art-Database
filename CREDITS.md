@@ -375,6 +375,7 @@ Original creators, contributors and game publishers retain their rights.
 | BLUS30697 | Michael Jackson: The Experience | KingDanett | [#715599](https://www.steamgriddb.com/grid/715599) |
 | BLUS30700 | Naughty Bear: Gold Edition | SiTWulf | [#377491](https://www.steamgriddb.com/grid/377491) |
 | BLUS30701 | Hyperdimension Neptunia | DisgrAce | [#411177](https://www.steamgriddb.com/grid/411177) |
+| BLUS30703 | Dynasty Warriors: Gundam 3 | Gundamguy2255 | [#884388](https://www.steamgriddb.com/grid/884388) |
 | BLUS30704 | Operation Flashpoint: Red River | Neuropod | [#430912](https://www.steamgriddb.com/grid/430912) |
 | BLUS30709 | Transformers: Dark of the Moon | Elke1131 | [#136644](https://www.steamgriddb.com/grid/136644) |
 | BLUS30710 | Kingdoms of Amalur: Reckoning | flamepanther | [#143175](https://www.steamgriddb.com/grid/143175) |

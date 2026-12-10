@@ -8205,10 +8205,17 @@
   },
   {
     "title_id": "BLUS30703",
-    "selected_asset_id": null,
+    "selected_asset_id": 884388,
     "confidence": "exact",
-    "selection": null,
-    "previews": []
+    "selection": "ranked",
+    "previews": [
+      {
+        "asset_id": 884388,
+        "url": "https://cdn2.steamgriddb.com/grid/070dadbd3a0bdc5fcbd88bdcb1cdfbe3.png",
+        "score": 0.0,
+        "page": "https://www.steamgriddb.com/grid/884388"
+      }
+    ]
   },
   {
     "title_id": "BLUS30704",

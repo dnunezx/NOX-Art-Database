@@ -3701,6 +3701,16 @@
       "artwork": "art/BLUS30701.png",
       "sha256": "55c3f38ea08e27cbfb61e77e6e7752c37c5e87af0956f8cc3987fffe74c94254"
     },
+    "BLUS30703": {
+      "title": "Dynasty Warriors: Gundam 3",
+      "creator": "Gundamguy2255",
+      "provider": "SteamGridDB",
+      "source_page": "https://www.steamgriddb.com/grid/884388",
+      "source_url": "https://cdn2.steamgriddb.com/grid/070dadbd3a0bdc5fcbd88bdcb1cdfbe3.png",
+      "asset_id": 884388,
+      "artwork": "art/BLUS30703.png",
+      "sha256": "7b3a6bf81cb38a2468dea3709b5f0c84b1738ea851ca39aa6d3ed29fe3d24f93"
+    },
     "BLUS30704": {
       "title": "Operation Flashpoint: Red River",
       "creator": "Neuropod",

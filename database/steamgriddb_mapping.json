@@ -11839,7 +11839,17 @@
         "dynasty warriors gundam 3"
       ],
       "release_year": null
-    }
+    },
+    "asset_id": 884388,
+    "asset_selection": "ranked",
+    "previews": [
+      {
+        "asset_id": 884388,
+        "url": "https://cdn2.steamgriddb.com/grid/070dadbd3a0bdc5fcbd88bdcb1cdfbe3.png",
+        "score": 0.0,
+        "page": "https://www.steamgriddb.com/grid/884388"
+      }
+    ]
   },
   "BLUS30704": {
     "game_id": 10704,
