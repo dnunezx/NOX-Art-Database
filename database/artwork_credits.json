@@ -2631,6 +2631,16 @@
       "artwork": "art/BLUS30439.png",
       "sha256": "b952fb264e84b78438f0606aef08ec3c15293ef9ef0fea715d5874446ec4928d"
     },
+    "BLUS30442": {
+      "title": "Midnight Club: Los Angeles: Complete Edition",
+      "creator": "devsteam133",
+      "provider": "SteamGridDB",
+      "source_page": "https://www.steamgriddb.com/grid/895369",
+      "source_url": "https://cdn2.steamgriddb.com/grid/c8b9e7d6ff49cd9e3d93a59bef1c3d85.png",
+      "asset_id": 895369,
+      "artwork": "art/BLUS30442.png",
+      "sha256": "c633336e95dac74784db1067f64e4c4f8011b98b6cf9e5a1a90a13afd3af006c"
+    },
     "BLUS30445": {
       "title": "Star Wars: The Force Unleashed: Ultimate Sith Edition",
       "creator": "Skyclad",

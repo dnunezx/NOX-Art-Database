@@ -268,6 +268,7 @@ Original creators, contributors and game publishers retain their rights.
 | BLUS30435 | Jurassic: The Hunted | MagieUltime | [#537478](https://www.steamgriddb.com/grid/537478) |
 | BLUS30437 | LEGO Harry Potter: Years 1-4 | cking | [#337071](https://www.steamgriddb.com/grid/337071) |
 | BLUS30439 | Dead Rising 2 | WeaponPC | [#139500](https://www.steamgriddb.com/grid/139500) |
+| BLUS30442 | Midnight Club: Los Angeles: Complete Edition | devsteam133 | [#895369](https://www.steamgriddb.com/grid/895369) |
 | BLUS30445 | Star Wars: The Force Unleashed: Ultimate Sith Edition | Skyclad | [#136598](https://www.steamgriddb.com/grid/136598) |
 | BLUS30447 | Scene It? Bright Lights! Big Screen! | Mentos0723 | [#733614](https://www.steamgriddb.com/grid/733614) |
 | BLUS30448 | Scene It? Bright Lights! Big Screen! | Mentos0723 | [#733614](https://www.steamgriddb.com/grid/733614) |

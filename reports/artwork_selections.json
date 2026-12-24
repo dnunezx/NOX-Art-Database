@@ -5771,10 +5771,23 @@
   },
   {
     "title_id": "BLUS30442",
-    "selected_asset_id": null,
+    "selected_asset_id": 895369,
     "confidence": "exact",
-    "selection": null,
-    "previews": []
+    "selection": "ranked",
+    "previews": [
+      {
+        "asset_id": 895369,
+        "url": "https://cdn2.steamgriddb.com/grid/c8b9e7d6ff49cd9e3d93a59bef1c3d85.png",
+        "score": 0.0,
+        "page": "https://www.steamgriddb.com/grid/895369"
+      },
+      {
+        "asset_id": 895370,
+        "url": "https://cdn2.steamgriddb.com/grid/7dfdfddc84cfec773ca4007b4244f711.png",
+        "score": 0.0,
+        "page": "https://www.steamgriddb.com/grid/895370"
+      }
+    ]
   },
   {
     "title_id": "BLUS30444",

@@ -12,7 +12,7 @@ Conclusive matches that pass validation are approved automatically. Only inconcl
 
 No entries in this section yet.
 
-## Approved artwork (692)
+## Approved artwork (693)
 
 | Preview | Game | Title ID | Approval | Contributor / source |
 |---|---|---|---|---|
@@ -405,6 +405,7 @@ No entries in this section yet.
 | [![BLUS30697](../thumbnails/BLUS30697.png)](../art/BLUS30697.png) | Michael Jackson: The Experience | `BLUS30697` | automatic | KingDanett<br>[asset #715599](https://www.steamgriddb.com/grid/715599) |
 | [![BLUS31059](../thumbnails/BLUS31059.png)](../art/BLUS31059.png) | Middle-Earth: Shadow of Mordor | `BLUS31059` | automatic | cking<br>[asset #341655](https://www.steamgriddb.com/grid/341655) |
 | [![BLUS30190](../thumbnails/BLUS30190.png)](../art/BLUS30190.png) | Midnight Club: Los Angeles | `BLUS30190` | automatic | ZazaMastro<br>[asset #480382](https://www.steamgriddb.com/grid/480382) |
+| [![BLUS30442](../thumbnails/BLUS30442.png)](../art/BLUS30442.png) | Midnight Club: Los Angeles: Complete Edition | `BLUS30442` | automatic | devsteam133<br>[asset #895369](https://www.steamgriddb.com/grid/895369) |
 | [![BLUS30547](../thumbnails/BLUS30547.png)](../art/BLUS30547.png) | Mindjack | `BLUS30547` | automatic | Shiios42<br>[asset #340422](https://www.steamgriddb.com/grid/340422) |
 | [![BLUS31426](../thumbnails/BLUS31426.png)](../art/BLUS31426.png) | Minecraft: PlayStation 3 Edition | `BLUS31426` | automatic | Purgenta<br>[asset #303594](https://www.steamgriddb.com/grid/303594) |
 | [![BLUS31579](../thumbnails/BLUS31579.png)](../art/BLUS31579.png) | Minecraft: Story Mode: A Telltale Games Series | `BLUS31579` | automatic | FrostGamer98<br>[asset #158306](https://www.steamgriddb.com/grid/158306) |
