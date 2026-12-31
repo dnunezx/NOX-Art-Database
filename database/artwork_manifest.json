@@ -2136,6 +2136,16 @@
       "resolution": "512x512",
       "status": "available"
     },
+    "BLUS30325": {
+      "artwork": "BLUS30325.png",
+      "thumbnail": "BLUS30325.png",
+      "sha256": "28cef36f8a3b9fd03c05e7eccd6dc100da3b9a29dcf4d777bcbaa1d8a8b04682",
+      "thumbnail_sha256": "8b59101c4b43a377246bef17979d2017f0a8227d29044c49cb2cff58a00fb571",
+      "steamgriddb_id": 5270671,
+      "asset_id": 896820,
+      "resolution": "512x512",
+      "status": "available"
+    },
     "BLUS30326": {
       "artwork": "BLUS30326.png",
       "thumbnail": "BLUS30326.png",

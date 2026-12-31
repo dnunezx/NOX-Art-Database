@@ -2131,6 +2131,16 @@
       "artwork": "art/BLUS30324.png",
       "sha256": "150b6e92bd4c8ee5086cfdb2f46147cfecfb147e191771a2426f92207ecc6787"
     },
+    "BLUS30325": {
+      "title": "Tony Hawk: Ride",
+      "creator": "devsteam133",
+      "provider": "SteamGridDB",
+      "source_page": "https://www.steamgriddb.com/grid/896820",
+      "source_url": "https://cdn2.steamgriddb.com/grid/eb2f0f3fe58326ddf42dd6b8ef7eef73.png",
+      "asset_id": 896820,
+      "artwork": "art/BLUS30325.png",
+      "sha256": "28cef36f8a3b9fd03c05e7eccd6dc100da3b9a29dcf4d777bcbaa1d8a8b04682"
+    },
     "BLUS30326": {
       "title": "G.I. Joe: The Rise of Cobra",
       "creator": "Arikado1476",

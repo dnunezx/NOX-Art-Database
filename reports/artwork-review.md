@@ -12,7 +12,7 @@ Conclusive matches that pass validation are approved automatically. Only inconcl
 
 No entries in this section yet.
 
-## Approved artwork (693)
+## Approved artwork (694)
 
 | Preview | Game | Title ID | Approval | Contributor / source |
 |---|---|---|---|---|
@@ -655,6 +655,7 @@ No entries in this section yet.
 | [![BLUS31568](../thumbnails/BLUS31568.png)](../art/BLUS31568.png) | Tony Hawk&#x27;s Pro Skater 5 | `BLUS31568` | automatic | Gector(lint)Nathan<br>[asset #742199](https://www.steamgriddb.com/grid/742199) |
 | [![BLUS30011](../thumbnails/BLUS30011.png)](../art/BLUS30011.png) | Tony Hawk&#x27;s Project 8 | `BLUS30011` | automatic | skyaos<br>[asset #156811](https://www.steamgriddb.com/grid/156811) |
 | [![BLUS30071](../thumbnails/BLUS30071.png)](../art/BLUS30071.png) | Tony Hawk&#x27;s Proving Ground | `BLUS30071` | automatic | Goof14<br>[asset #439383](https://www.steamgriddb.com/grid/439383) |
+| [![BLUS30325](../thumbnails/BLUS30325.png)](../art/BLUS30325.png) | Tony Hawk: Ride | `BLUS30325` | automatic | devsteam133<br>[asset #896820](https://www.steamgriddb.com/grid/896820) |
 | [![BLUS30542](../thumbnails/BLUS30542.png)](../art/BLUS30542.png) | Tony Hawk: Shred | `BLUS30542` | automatic | Goof14<br>[asset #491403](https://www.steamgriddb.com/grid/491403) |
 | [![BLUS30427](../thumbnails/BLUS30427.png)](../art/BLUS30427.png) | Top Spin 4 | `BLUS30427` | automatic | Shiios42<br>[asset #338196](https://www.steamgriddb.com/grid/338196) |
 | [![BLUS30709](../thumbnails/BLUS30709.png)](../art/BLUS30709.png) | Transformers: Dark of the Moon | `BLUS30709` | automatic | Elke1131<br>[asset #136644](https://www.steamgriddb.com/grid/136644) |

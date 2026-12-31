@@ -6517,7 +6517,29 @@
         "tony hawk ride"
       ],
       "release_year": null
-    }
+    },
+    "asset_id": 896820,
+    "asset_selection": "ranked",
+    "previews": [
+      {
+        "asset_id": 896820,
+        "url": "https://cdn2.steamgriddb.com/grid/eb2f0f3fe58326ddf42dd6b8ef7eef73.png",
+        "score": 0.0,
+        "page": "https://www.steamgriddb.com/grid/896820"
+      },
+      {
+        "asset_id": 896821,
+        "url": "https://cdn2.steamgriddb.com/grid/051501a6982ca3713fb43715724151ed.png",
+        "score": 0.0,
+        "page": "https://www.steamgriddb.com/grid/896821"
+      },
+      {
+        "asset_id": 896822,
+        "url": "https://cdn2.steamgriddb.com/grid/fdd581e2d937d704e0e2ddcaa172a0db.png",
+        "score": 0.0,
+        "page": "https://www.steamgriddb.com/grid/896822"
+      }
+    ]
   },
   "BLUS30326": {
     "game_id": 5259704,
