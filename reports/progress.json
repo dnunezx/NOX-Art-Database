@@ -1,11 +1,11 @@
 {
   "total_title_ids": 1238,
-  "processed_artwork": 694,
-  "hosted_pngs": 694,
+  "processed_artwork": 695,
+  "hosted_pngs": 695,
   "awaiting_review": 305,
-  "automatically_approved": 694,
+  "automatically_approved": 695,
   "manually_approved": 0,
-  "missing_retry": 238,
+  "missing_retry": 237,
   "ready_for_next_batch": 0,
   "batch_size": 100
 }

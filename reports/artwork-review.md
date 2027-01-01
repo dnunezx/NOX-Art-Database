@@ -12,7 +12,7 @@ Conclusive matches that pass validation are approved automatically. Only inconcl
 
 No entries in this section yet.
 
-## Approved artwork (694)
+## Approved artwork (695)
 
 | Preview | Game | Title ID | Approval | Contributor / source |
 |---|---|---|---|---|
@@ -419,6 +419,7 @@ No entries in this section yet.
 | [![BLUS31571](../thumbnails/BLUS31571.png)](../art/BLUS31571.png) | Monster High: New Ghoul in School | `BLUS31571` | automatic | ScarletteSkunk<br>[asset #523041](https://www.steamgriddb.com/grid/523041) |
 | [![BLUS30246](../thumbnails/BLUS30246.png)](../art/BLUS30246.png) | Mortal Kombat vs. DC Universe | `BLUS30246` | automatic | Shiios42<br>[asset #340803](https://www.steamgriddb.com/grid/340803) |
 | [![BLUS30902](../thumbnails/BLUS30902.png)](../art/BLUS30902.png) | Mortal Kombat: Komplete Edition | `BLUS30902` | automatic | anteR<br>[asset #387965](https://www.steamgriddb.com/grid/387965) |
+| [![BLUS30656](../thumbnails/BLUS30656.png)](../art/BLUS30656.png) | MotoGP 10/11 | `BLUS30656` | automatic | LutzPS<br>[asset #898302](https://www.steamgriddb.com/grid/898302) |
 | [![BCUS98137](../thumbnails/BCUS98137.png)](../art/BCUS98137.png) | MotorStorm | `BCUS98137` | automatic | reTokyo<br>[asset #209704](https://www.steamgriddb.com/grid/209704) |
 | [![BCUS98242](../thumbnails/BCUS98242.png)](../art/BCUS98242.png) | MotorStorm: Apocalypse | `BCUS98242` | automatic | Purgenta<br>[asset #278227](https://www.steamgriddb.com/grid/278227) |
 | [![BCUS98155](../thumbnails/BCUS98155.png)](../art/BCUS98155.png) | MotorStorm: Pacific Rift | `BCUS98155` | automatic | reTokyo<br>[asset #209979](https://www.steamgriddb.com/grid/209979) |

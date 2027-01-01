@@ -3611,6 +3611,16 @@
       "artwork": "art/BLUS30653.png",
       "sha256": "78d3d7b9bf307b56b8a66e4dbaedcd320acb26577865184ee548144f523bfedc"
     },
+    "BLUS30656": {
+      "title": "MotoGP 10/11",
+      "creator": "LutzPS",
+      "provider": "SteamGridDB",
+      "source_page": "https://www.steamgriddb.com/grid/898302",
+      "source_url": "https://cdn2.steamgriddb.com/grid/2b270b48b203529e1bb9b4f0e8641b93.png",
+      "asset_id": 898302,
+      "artwork": "art/BLUS30656.png",
+      "sha256": "4a3ff8899389ac16a25cf3fd0a5e70f602ec5eac35fa9e92cc51b95e694d386a"
+    },
     "BLUS30663": {
       "title": "Ben 10: Ultimate Alien: Cosmic Destruction",
       "creator": "Omnix_01",

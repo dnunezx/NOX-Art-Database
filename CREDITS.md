@@ -366,6 +366,7 @@ Original creators, contributors and game publishers retain their rights.
 | BLUS30651 | Bulletstorm | CriticalComposer | [#138126](https://www.steamgriddb.com/grid/138126) |
 | BLUS30652 | No More Heroes: Heroes' Paradise | fraiak | [#252792](https://www.steamgriddb.com/grid/252792) |
 | BLUS30653 | Shadows of the Damned | Shiios42 | [#347543](https://www.steamgriddb.com/grid/347543) |
+| BLUS30656 | MotoGP 10/11 | LutzPS | [#898302](https://www.steamgriddb.com/grid/898302) |
 | BLUS30663 | Ben 10: Ultimate Alien: Cosmic Destruction | Omnix_01 | [#169723](https://www.steamgriddb.com/grid/169723) |
 | BLUS30666 | Saints Row: The Third | TheKersalMassive | [#193730](https://www.steamgriddb.com/grid/193730) |
 | BLUS30669 | Child of Eden | fia | [#560782](https://www.steamgriddb.com/grid/560782) |

@@ -11509,7 +11509,23 @@
         "motogp 10 11"
       ],
       "release_year": null
-    }
+    },
+    "asset_id": 898302,
+    "asset_selection": "ranked",
+    "previews": [
+      {
+        "asset_id": 898302,
+        "url": "https://cdn2.steamgriddb.com/grid/2b270b48b203529e1bb9b4f0e8641b93.png",
+        "score": 0.0,
+        "page": "https://www.steamgriddb.com/grid/898302"
+      },
+      {
+        "asset_id": 898305,
+        "url": "https://cdn2.steamgriddb.com/grid/d41dab44ddfb5e5f4e989ea3542d916d.png",
+        "score": 0.0,
+        "page": "https://www.steamgriddb.com/grid/898305"
+      }
+    ]
   },
   "BLUS30658": {
     "game_id": 5293577,

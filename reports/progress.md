@@ -1,11 +1,11 @@
 # US disc artwork progress
 
 - total title ids: 1238
-- processed artwork: 694
-- hosted pngs: 694
+- processed artwork: 695
+- hosted pngs: 695
 - awaiting review: 305
-- automatically approved: 694
+- automatically approved: 695
 - manually approved: 0
-- missing retry: 238
+- missing retry: 237
 - ready for next batch: 0
 - batch size: 100
